@@ -2,9 +2,10 @@
 imdb_id: tt0083542
 slug: alone-in-the-dark-1982
 grade: D+
-date: 2025-10-14
-synopsis: During a city-wide blackout, asylum escapees Jack Palance and Martin Landau lay siege to their new doctor's suburban home.
-
+date: 2026-11-27
+synopsis: During a city-wide blackout, asylum escapees Jack Palance and Martin Landau
+  lay siege to their new doctor's suburban home.
+title: Alone in the Dark (1982)
 ---
 
 Here's a horror film that can't decide what it wants to be. It wants to be scary. It wants to be funny. It wants to say something profound about madness and sanity. It ends up being none of these things consistently, though it has its moments.
@@ -15,7 +16,7 @@ Landau steals the picture. He knows exactly what kind of movie this should be. H
 
 And that's the problem. Sholder, making his debut, wants his cake and to eat it too. In one scene we get Palance delivering the wonderfully absurd line, "There are no crazy people, doctor, we're all just on vacation." In another, we get a child molester alone with a little girl, insisting they go upstairs to her room. You can't mix that kind of genuine darkness with camp and expect it to work.
 
-At least the film looks good. The New Jersey locations are atmospheric. The night photography is first-rate. But the characters are fatally underwritten. Every woman in the movie freezes when confronted with danger. One can't even climb stairs. Meanwhile, our hero--played by Dwight Schultz--refuses weapons and makes one boneheaded decision after another. By the time the finale rolls around, you stop caring whether they live or die. In a surprise given the adults' listless performances, the family's tween daughter proves the most engaging, displaying a maturity beyond her years without seeming cloying.
+At least the film looks good. The New Jersey locations are atmospheric. The night photography is first-rate. But the characters are fatally underwritten. Every woman in the movie freezes when confronted with danger. One can't even climb stairs. Meanwhile, our hero--played by Dwight Schultz--refuses weapons and makes one boneheaded decision after another. By the time the finale rolls around, you stop caring whether they live or die. In a surprise given the adults' listless performances, the family's tween daughter proves the most engaging, displaying agency and maturity beyond her years without seeming cloying.
 
 Then there are the plot holes. The inmates escape because a blackout knocks out the electronic locks. Fine. But what about backup generators? Don't maximum security facilities have redundant systems? We get one throwaway line about the auxiliary generator failing. That's lazy.
 
