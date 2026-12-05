@@ -6,6 +6,7 @@ slug: silent-night-deadly-night-1984
 venue: null
 venueNotes: null
 medium: Blu-ray
-mediumNotes: 2017 | Shout Factory | Unrated Version
+mediumNotes: Shout Factory, 2017
 ---
 
+Unrated version.
