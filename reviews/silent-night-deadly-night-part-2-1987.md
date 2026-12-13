@@ -1,15 +1,27 @@
 ---
-date: 2021-12-11
+date: 2026-12-07
 imdb_id: tt0093974
-grade: C
+grade: B-
 slug: silent-night-deadly-night-part-2-1987
-title: Silent Night, Deadly Night Part 2 (1987)
+synopsis: Ricky recounts his older brother's killing spree over footage recycled from the first film, then his own, "Garbage day!" included.
 ---
 
-In a psychiatric hospital several years after <span data-imdb-id="tt0088117">the first film</span>, Ricky, the younger brother of the first film's killer, recounts the events leading to his incarceration. He begins by re-telling the first movie. I knew going in that this entry recycled a ton of footage. Maybe this lessened the sense of feeling cheated. Regardless, I enjoyed this highlight reel of the first film's sleazy bits.
+After <span data-imdb-id="tt0088117">_Silent Night, Deadly Night_</span> was pulled from theaters in 1984, its producers still owned a movie and wanted their money back. They hired a post-production house to cut it into a sequel. That kind of plan makes perfect sense in an accountant's office. Lee Harry, an editor at the house, sat down with Joseph H. Earle and found a way to wrap new footage around the old, and the result is one of the stranger and more entertaining slasher films of its decade.
 
-<!-- end -->
+It opens in an asylum, where Ricky (Eric Freeman), the younger brother of Billy, the first film's killer, tells a psychiatrist (James Newman) how he got there. He starts by telling the first movie. Almost 40 of this one's 88 minutes belong to its predecessor, and the psychiatrist sits through them with the patience of a man billing by the hour. I knew about the recycled footage going in, so I can't say I was cheated, and I'll admit I enjoyed seeing the sleazy parts again.
 
-The recap done, the film transitions to its own material. The snowy, isolated Utah vistas are out, replaced with sunny Los Angeles. Eric Freeman's performance as Ricky careens between stoic and flippant, sometimes in the same scene.
+Harry found the original mean-spirited, and he recut the borrowed scenes to suit his taste. The murder of Ricky's parents, which in 1984 played like something out of <span data-imdb-id="tt0068833">_The Last House on the Left_</span>, is over faster here and no longer feels like an endurance test. Billy's final snap plays better than it did the first time, though the sledding scene loses the awkward rhythm that made it stick. What's left is a greatest-hits album of the first movie, with the tracks shaved down so they all fit.
 
-Combined, these ingredients present an uproarious take on horror villains and modern Los Angeles artifice. Consider how, when Ricky murders a would-be rapist in cartoonish fashion, the victimized woman responds with a deadpan "Thank you." Or my favorite scene, where Ricky and his girlfriend attend a movie about a murderous Santa Claus (featuring footage from the first film) and Ricky murders two loudmouth patrons. It's as though director Lee Harry knew he lacked the resources to make a sequel and opted for satire instead.
+Then Ricky grows up. The snowbound emptiness of Utah gives way to Sierra Madre, California, where Christmas looks like late May, and the movie gets down to its real business, which is making fun of what you just watched. During the recap, a woman recoils in horror from Billy after he kills her attacker. In the new footage, a teenage Ricky runs down a would-be rapist with a jeep, more than once, and the woman he saved looks up and says "Thank you" with all the feeling of someone signing for a package.
+
+Freeman plays a beginner's idea of a tough-guy psycho, lurching between stone-faced and flippant, sometimes inside one scene. Watch his eyebrows. They're giving their own performance. Harry was a first-time director on an impossible schedule and had no time to coach anyone, so Freeman was left to work it out alone. The first time I saw the movie, I thought he was awful. I have since seen it several more times, which tells you something, if only about me. A performance has to be judged by the movie it's in. Robert Brian Wilson's Billy belonged to a grim little drama. Freeman's Ricky belongs to a comedy, and as a parody of Wilson he is close to perfect.
+
+Most of Ricky's victims are people the audience won't miss. After the rapist comes a loan shark, finished off with an umbrella in an alley. Then, in my favorite scene, Ricky and his girlfriend Jennifer (Elizabeth Kaitan) go to a movie about a killer Santa Claus, which means more footage from the first film, and a patron won't stop talking. Sitting beside him, saying nothing, is Lee Harry himself, a Silent Bob to the loudmouth's Jay. I have sat near his kind in theaters for decades, and I found Ricky's solution to the problem therapeutic. 
+
+Later, when a rich kid roughs up Jennifer on a tidy suburban street, Ricky electrocutes him with jumper cables hooked to a car. That sends Ricky on a rampage. He tears the antenna off a parked car, and Jennifer, grasping her situation at once, says "Uh-oh!" in the tone of a woman who has remembered the roast, and then she runs. She doesn't get far. A rent-a-cop shows up and gets shot with his own gun. Ricky strolls down the block with it, shooting nearly everyone he meets and offering a non sequitur before each one. 
+
+"Garbage day!" he announces to a man hauling out his trash. That clip has been watched millions of times on YouTube, mostly by people who have no idea a movie is attached to it, which must be a strange thing for Eric Freeman to think about. Afterward, a little girl rides her bike into Ricky, and he smiles and sends her on her way. Even at full boil the movie won't be cruel, which was Harry's idea all along.
+
+Ricky's last target is Mother Superior, who ran the brothers' orphanage. Lilyan Chauvin made her the scariest thing in the first film. Jean Miller has the role now, and the character shows up in the third act like a relative who had to be invited. What the movie gives up in menace, Harry makes back in action and pace, including a car-roll stunt that comes so close to the stuntman that you can see him flinch.
+
+Horror fans expecting the first film's isolation and dread will be disappointed, and they are entitled to be. But those who enjoy satires like <span data-imdb-id="tt0092076">_The Texas Chainsaw Massacre 2_</span> or <span data-imdb-id="tt0065466">_Beyond the Valley of the Dolls_</span> should seek this one out. If you like both kinds of Christmas horror, the grim and the goofy, this entry gives you most of the first movie and a new one besides, all in 88 minutes. 
