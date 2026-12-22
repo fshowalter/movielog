@@ -2,7 +2,7 @@
   "imdbId": "tt0075802",
   "slug": "palace-carnage-1978",
   "title": "Palace Carnage",
-  "originalTitle": "Can ku da ci sha",
+  "originalTitle": "Qing gong da ci sha",
   "sortTitle": "palace-carnage-1978",
   "year": "1978",
   "releaseDate": "1978-01-19",
@@ -64,9 +64,9 @@
     },
     {
       "imdbId": "nm0266652",
-      "name": "Fan Mei-Sheng",
+      "name": "Mei-Sheng Fan",
       "roles": [
-        "Yi Sheng-lei"
+        "Yi Sheng-nan"
       ],
       "notes": "(as Mei Sheng Fan)"
     },
@@ -95,7 +95,7 @@
       "imdbId": "nm0516316",
       "name": "Lo Lieh",
       "roles": [
-        "Suen Pao-ying"
+        "Sun Pao-ying"
       ],
       "notes": "(as Lieh Lo)"
     },
@@ -103,18 +103,121 @@
       "imdbId": "nm1799333",
       "name": "Szu-Chia Chen",
       "roles": [
-        "Ma Yu-ping"
+        "Ma Yu-lan"
+      ]
+    },
+    {
+      "imdbId": "nm0487372",
+      "name": "Lao Shen",
+      "roles": [
+        "Royal bodyguard"
+      ]
+    },
+    {
+      "imdbId": "nm0473322",
+      "name": "Kuan-Chung Ku",
+      "roles": [
+        "4th Brother"
+      ]
+    },
+    {
+      "imdbId": "nm0398959",
+      "name": "Hui-Huang Lin",
+      "roles": [
+        "Han patriot"
+      ]
+    },
+    {
+      "imdbId": "nm0155572",
+      "name": "Kang-Yeh Cheng",
+      "roles": []
+    },
+    {
+      "imdbId": "nm0157378",
+      "name": "Chih-Ching Yang",
+      "roles": [
+        "Court official Pao Lao"
+      ]
+    },
+    {
+      "imdbId": "nm0345157",
+      "name": "Wen-Chung Ku",
+      "roles": [
+        "Grand tutor Yang"
+      ]
+    },
+    {
+      "imdbId": "nm0151169",
+      "name": "Han-Chen Wang",
+      "roles": []
+    },
+    {
+      "imdbId": "nm0359151",
+      "name": "Han Chiang",
+      "roles": []
+    },
+    {
+      "imdbId": "nm0583955",
+      "name": "Miao Ching",
+      "roles": [
+        "Llama cardinal Na Kou-Pin"
+      ]
+    },
+    {
+      "imdbId": "nm0490548",
+      "name": "Hui-Ling Liu",
+      "roles": [
+        "Female squad member"
+      ]
+    },
+    {
+      "imdbId": "nm0160865",
+      "name": "Norman Chu",
+      "roles": [],
+      "notes": "(as Shao-Chiang Hsu)"
+    },
+    {
+      "imdbId": "nm0943096",
+      "name": "Hang-Sheng Wu",
+      "roles": [
+        "Han patriot"
+      ]
+    },
+    {
+      "imdbId": "nm0947805",
+      "name": "Pan Pan Yeung",
+      "roles": [
+        "Female squad member"
+      ],
+      "notes": "(as Pan-Pan Yang)"
+    },
+    {
+      "imdbId": "nm2099121",
+      "name": "Mei Hua Chen",
+      "roles": [
+        "Female squad member"
+      ]
+    },
+    {
+      "imdbId": "nm3148395",
+      "name": "Ping-Ping Shih",
+      "roles": [
+        "Female squad member"
       ]
     },
     {
       "imdbId": "nm0270495",
       "name": "Fei Ai",
-      "roles": []
+      "roles": [
+        "Guillotine squad recruit"
+      ]
     },
     {
       "imdbId": "nm0156449",
       "name": "Chi-Ping Chang",
-      "roles": []
+      "roles": [
+        "Ching soldier"
+      ]
     },
     {
       "imdbId": "nm7476540",
@@ -124,22 +227,16 @@
     {
       "imdbId": "nm1824193",
       "name": "Hsi Chang",
-      "roles": []
-    },
-    {
-      "imdbId": "nm2099121",
-      "name": "Mei Hua Chen",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0155572",
-      "name": "Kang-Yeh Cheng",
-      "roles": []
+      "roles": [
+        "Court official"
+      ]
     },
     {
       "imdbId": "nm2973756",
       "name": "Sze Cheng",
-      "roles": []
+      "roles": [
+        "Palace Han courtesan"
+      ]
     },
     {
       "imdbId": "nm1747431",
@@ -152,11 +249,6 @@
       "roles": []
     },
     {
-      "imdbId": "nm0359151",
-      "name": "Han Chiang",
-      "roles": []
-    },
-    {
       "imdbId": "nm3082237",
       "name": "Tien-Chu Chin",
       "roles": []
@@ -164,13 +256,10 @@
     {
       "imdbId": "nm0157304",
       "name": "Yuet-Sang Chin",
-      "roles": [],
+      "roles": [
+        "Palace guard"
+      ],
       "notes": "(as Yueh-Sheng Chien)"
-    },
-    {
-      "imdbId": "nm0583955",
-      "name": "Miao Ching",
-      "roles": []
     },
     {
       "imdbId": "nm0161177",
@@ -180,19 +269,25 @@
     {
       "imdbId": "nm1318902",
       "name": "Fung Ging-Man",
-      "roles": [],
-      "notes": "(as Ging-Man Fung)"
+      "roles": [
+        "Executioner"
+      ],
+      "notes": "(as Jing-Wen Feng)"
     },
     {
       "imdbId": "nm0025546",
       "name": "Fung Hak-On",
-      "roles": [],
-      "notes": "(as Hark-On Fung)"
+      "roles": [
+        "Guillotine squad member"
+      ],
+      "notes": "(as Ko-An Feng)"
     },
     {
       "imdbId": "nm1169107",
       "name": "Kai Kang",
-      "roles": []
+      "roles": [
+        "Han patriot"
+      ]
     },
     {
       "imdbId": "nm4005973",
@@ -200,50 +295,37 @@
       "roles": []
     },
     {
-      "imdbId": "nm0473322",
-      "name": "Kuan-Chung Ku",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0345157",
-      "name": "Wen-Chung Ku",
-      "roles": []
-    },
-    {
       "imdbId": "nm0514960",
       "name": "Chun-Fai Lau",
-      "roles": [],
+      "roles": [
+        "Han patriot"
+      ],
       "notes": "(as Chun-Hui Liu)"
     },
     {
       "imdbId": "nm0444343",
       "name": "Sau-Kei Lee",
-      "roles": []
+      "roles": [
+        "Condemned Ching official"
+      ]
     },
     {
       "imdbId": "nm2531615",
       "name": "Heng Li",
-      "roles": []
+      "roles": [
+        "Han patriot"
+      ]
     },
     {
       "imdbId": "nm1796567",
       "name": "Shang-Yun Liang",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0398959",
-      "name": "Hui-Huang Lin",
-      "roles": [],
-      "notes": "(as Fai Wong Lam)"
+      "roles": [
+        "Ching soldier encountered by Na Lan"
+      ]
     },
     {
       "imdbId": "nm1675222",
       "name": "Yuen Lin",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0490548",
-      "name": "Hui-Ling Liu",
       "roles": []
     },
     {
@@ -260,8 +342,10 @@
     {
       "imdbId": "nm2389603",
       "name": "Wong Mei",
-      "roles": [],
-      "notes": "(as Mei Wong)"
+      "roles": [
+        "Guillotine squad member"
+      ],
+      "notes": "(as Mei Huang)"
     },
     {
       "imdbId": "nm1794908",
@@ -272,32 +356,30 @@
     {
       "imdbId": "nm1714999",
       "name": "Gwa-Pau Sai",
-      "roles": []
+      "roles": [
+        "Villager at execution"
+      ]
     },
     {
       "imdbId": "nm0787935",
       "name": "Kwai Shan",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0487372",
-      "name": "Lao Shen",
-      "roles": []
-    },
-    {
-      "imdbId": "nm3148395",
-      "name": "Ping-Ping Shih",
-      "roles": []
+      "roles": [
+        "Lin Chia"
+      ]
     },
     {
       "imdbId": "nm2407459",
       "name": "Chun-Te Tai",
-      "roles": []
+      "roles": [
+        "Eunuch Hsiao Chi-tsi"
+      ]
     },
     {
       "imdbId": "nm1832825",
       "name": "Te-Chiang Teng",
-      "roles": []
+      "roles": [
+        "Han patriot"
+      ]
     },
     {
       "imdbId": "nm2889936",
@@ -309,12 +391,16 @@
     {
       "imdbId": "nm2501977",
       "name": "Tung Ting",
-      "roles": []
+      "roles": [
+        "Ching soldier at execution"
+      ]
     },
     {
       "imdbId": "nm0268808",
       "name": "Fat Tsui",
-      "roles": [],
+      "roles": [
+        "Guillotine squad member"
+      ],
       "notes": "(as Fa Hsu)"
     },
     {
@@ -325,13 +411,17 @@
     {
       "imdbId": "nm1796608",
       "name": "Lo Wai",
-      "roles": [],
+      "roles": [
+        "Guillotine squad member"
+      ],
       "notes": "(as Wai Lo)"
     },
     {
       "imdbId": "nm0910865",
       "name": "Cheng-Cheng Wang",
-      "roles": []
+      "roles": [
+        "Palace Ching courtesan"
+      ]
     },
     {
       "imdbId": "nm0157900",
@@ -339,19 +429,11 @@
       "roles": []
     },
     {
-      "imdbId": "nm0151169",
-      "name": "Han-Chen Wang",
-      "roles": []
-    },
-    {
       "imdbId": "nm1425191",
       "name": "Chi-Keung Wong",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0943096",
-      "name": "Hang-Sheng Wu",
-      "roles": []
+      "roles": [
+        "Guillotine squad member"
+      ]
     },
     {
       "imdbId": "nm3114260",
@@ -359,45 +441,58 @@
       "roles": []
     },
     {
-      "imdbId": "nm0157378",
-      "name": "Chih-Ching Yang",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0947805",
-      "name": "Pan Pan Yeung",
-      "roles": [],
-      "notes": "(as Pan-Pan Yang)"
-    },
-    {
       "imdbId": "nm0950707",
       "name": "Biao Yuen",
-      "roles": []
+      "roles": [
+        "Llama fighter"
+      ]
     },
     {
       "imdbId": "nm0950710",
       "name": "Brandy Yuen",
-      "roles": []
+      "roles": [
+        "Guillotine squad member"
+      ]
     },
     {
       "imdbId": "nm0082898",
       "name": "Bun Yuen",
+      "roles": [
+        "Llama fighter"
+      ]
+    },
+    {
+      "imdbId": "nm0950604",
+      "name": "Cheung-Yan Yuen",
+      "roles": [
+        "Guillotine squad member"
+      ]
+    },
+    {
+      "imdbId": "nm0477035",
+      "name": "Corey Yuen",
       "roles": []
     },
     {
       "imdbId": "nm0950751",
       "name": "Shun-Yee Yuen",
-      "roles": []
+      "roles": [
+        "Han patriot"
+      ]
     },
     {
       "imdbId": "nm0950757",
       "name": "Wah Yuen",
-      "roles": []
+      "roles": [
+        "Han patriot"
+      ]
     },
     {
       "imdbId": "nm0950761",
       "name": "Yat-Chor Yuen",
-      "roles": []
+      "roles": [
+        "Ching soldier"
+      ]
     }
   ],
   "writers": [

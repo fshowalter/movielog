@@ -9,8 +9,7 @@
   "runtimeMinutes": 90,
   "countries": [
     "Italy",
-    "France",
-    "United States"
+    "France"
   ],
   "genres": [
     "Action",
@@ -22,7 +21,8 @@
   "directors": [
     {
       "imdbId": "nm0869664",
-      "name": "Jacques Tourneur"
+      "name": "Jacques Tourneur",
+      "notes": "directed by"
     },
     {
       "imdbId": "nm0883213",
@@ -73,13 +73,6 @@
       "notes": "(as Daniele Varga)"
     },
     {
-      "imdbId": "nm0521463",
-      "name": "Gianni Loti",
-      "roles": [
-        "Teucro"
-      ]
-    },
-    {
       "imdbId": "nm0132035",
       "name": "Miranda Campa",
       "roles": [
@@ -87,10 +80,10 @@
       ]
     },
     {
-      "imdbId": "nm0380881",
-      "name": "Philippe Hersent",
+      "imdbId": "nm0521463",
+      "name": "Gianni Loti",
       "roles": [
-        "Callimaco"
+        "Teucro"
       ]
     },
     {
@@ -108,53 +101,17 @@
       ]
     },
     {
+      "imdbId": "nm0380881",
+      "name": "Philippe Hersent",
+      "roles": [
+        "Callimaco"
+      ]
+    },
+    {
       "imdbId": "nm0733598",
       "name": "Daniela Rocca",
       "roles": [
         "Karis"
-      ]
-    },
-    {
-      "imdbId": "nm0716313",
-      "name": "Sergio Ciani",
-      "roles": [
-        "Euros"
-      ]
-    },
-    {
-      "imdbId": "nm0266886",
-      "name": "Franco Fantasia",
-      "roles": [
-        "Senator"
-      ]
-    },
-    {
-      "imdbId": "nm0518352",
-      "name": "Carlo Lombardi",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0051110",
-      "name": "Ignazio Balsamo",
-      "roles": [
-        "Ship's Captain"
-      ]
-    },
-    {
-      "imdbId": "nm0743102",
-      "name": "Gian Paolo Rosmino",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0335694",
-      "name": "Walter Grant",
-      "roles": []
-    },
-    {
-      "imdbId": "nm0558326",
-      "name": "Maria Grazia Sandri",
-      "roles": [
-        "Andromeda's Handmaid"
       ]
     },
     {
@@ -163,7 +120,7 @@
       "roles": [
         "Karis"
       ],
-      "notes": "(voice: french version)"
+      "notes": "(voice: French version)"
     },
     {
       "imdbId": "nm0290670",
@@ -171,7 +128,7 @@
       "roles": [
         "Senator"
       ],
-      "notes": "(voice: french version)"
+      "notes": "(voice: French version)"
     },
     {
       "imdbId": "nm0584858",
@@ -179,7 +136,7 @@
       "roles": [
         "Phillipides"
       ],
-      "notes": "(voice: french version)"
+      "notes": "(voice: French version)"
     },
     {
       "imdbId": "nm0874576",
@@ -187,7 +144,7 @@
       "roles": [
         "Darius - King of Persia"
       ],
-      "notes": "(voice: french version)"
+      "notes": "(voice: French version)"
     }
   ],
   "writers": [

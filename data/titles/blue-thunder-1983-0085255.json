@@ -18,7 +18,8 @@
   "directors": [
     {
       "imdbId": "nm0000824",
-      "name": "John Badham"
+      "name": "John Badham",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -225,8 +226,7 @@
       "name": "James W. Gavin",
       "roles": [
         "Helicopter Pilot"
-      ],
-      "notes": "(as James Gavin)"
+      ]
     },
     {
       "imdbId": "nm0295062",
@@ -298,7 +298,8 @@
       "name": "Jerry Ziesmer",
       "roles": [
         "Pilot"
-      ]
+      ],
+      "notes": "(as Jerry Zeismer)"
     },
     {
       "imdbId": "nm0493058",
@@ -385,11 +386,12 @@
     {
       "imdbId": "nm0639321",
       "name": "Dan O'Bannon",
-      "notes": "&"
+      "notes": "written by &"
     },
     {
       "imdbId": "nm0415979",
-      "name": "Don Jakoby"
+      "name": "Don Jakoby",
+      "notes": "written by"
     }
   ],
   "runtimeMinutes": 109,

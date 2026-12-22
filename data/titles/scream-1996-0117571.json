@@ -16,7 +16,8 @@
   "directors": [
     {
       "imdbId": "nm0000127",
-      "name": "Wes Craven"
+      "name": "Wes Craven",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -29,10 +30,11 @@
     },
     {
       "imdbId": "nm0413996",
-      "name": "Roger Jackson",
+      "name": "Roger L. Jackson",
       "roles": [
         "Phone Voice"
-      ]
+      ],
+      "notes": "(as Roger Jackson)"
     },
     {
       "imdbId": "nm0909384",

@@ -17,7 +17,8 @@
   "directors": [
     {
       "imdbId": "nm0796923",
-      "name": "Don Siegel"
+      "name": "Don Siegel",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -166,8 +167,9 @@
       "imdbId": "nm0585229",
       "name": "Barry Michlin",
       "roles": [
-        "Talent Booker - segment \"Max\""
-      ]
+        "Talent Booker"
+      ],
+      "notes": "(segment \"Max\")"
     },
     {
       "imdbId": "nm0353391",

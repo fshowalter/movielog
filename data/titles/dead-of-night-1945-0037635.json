@@ -15,27 +15,27 @@
     "Horror",
     "Mystery"
   ],
-  "runtimeMinutes": 77,
+  "runtimeMinutes": 95,
   "directors": [
     {
       "imdbId": "nm0146709",
       "name": "Alberto Cavalcanti",
-      "notes": "directed by (as Cavalcanti)"
+      "notes": "directed by (segments \"Christmas Party\", \"The Ventriloquist\") (as Cavalcanti)"
     },
     {
       "imdbId": "nm0187769",
       "name": "Charles Crichton",
-      "notes": "directed by"
+      "notes": "directed by (segment \"Golfing\")"
     },
     {
       "imdbId": "nm0213136",
       "name": "Basil Dearden",
-      "notes": "directed by"
+      "notes": "directed by (segment \"The Hearse friver\")"
     },
     {
       "imdbId": "nm0357607",
       "name": "Robert Hamer",
-      "notes": "directed by"
+      "notes": "directed by (segment \"Mirror\")"
     }
   ],
   "performers": [
@@ -44,35 +44,40 @@
       "name": "Mervyn Johns",
       "roles": [
         "Walter Craig"
-      ]
+      ],
+      "notes": "(segment \"Overarching story at farmhouse\")"
     },
     {
       "imdbId": "nm0191745",
       "name": "Roland Culver",
       "roles": [
         "Eliot Foley"
-      ]
+      ],
+      "notes": "(segment \"Overarching story at farmhouse\")"
     },
     {
       "imdbId": "nm0581146",
       "name": "Mary Merrall",
       "roles": [
         "Mrs. Foley"
-      ]
+      ],
+      "notes": "(segment \"Overarching story at farmhouse\")"
     },
     {
       "imdbId": "nm0936727",
       "name": "Googie Withers",
       "roles": [
         "Joan Cortland"
-      ]
+      ],
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Haunted Mirror\")"
     },
     {
       "imdbId": "nm0884776",
       "name": "Frederick Valk",
       "roles": [
         "Dr. Van Straaten"
-      ]
+      ],
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0047850",
@@ -80,127 +85,145 @@
       "roles": [
         "Hugh Grainger"
       ],
-      "notes": "(as Antony Baird)"
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Hoarse Driver\") (as Antony Baird)"
     },
     {
       "imdbId": "nm0398141",
       "name": "Sally Ann Howes",
       "roles": [
         "Sally O'Hara"
-      ]
+      ],
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Christmas Party\")"
     },
     {
       "imdbId": "nm0943916",
       "name": "Robert Wyndham",
       "roles": [
         "Dr. Albury"
-      ]
+      ],
+      "notes": "(segment \"The Hoarse Driver\")"
     },
     {
       "imdbId": "nm0446532",
       "name": "Judy Kelly",
       "roles": [
         "Joyce Grainger"
-      ]
+      ],
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Hoarse Driver\")"
     },
     {
       "imdbId": "nm0539942",
       "name": "Miles Malleson",
       "roles": [
-        "Hearse Driver"
-      ]
+        "Hearse Driver",
+        "Bus conductor",
+        "The Jailer"
+      ],
+      "notes": "(segments \"The Hoarse Driver\", \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0019990",
       "name": "Michael Allan",
       "roles": [
         "Jimmy Watson"
-      ]
+      ],
+      "notes": "(segment \"The Christmas Party\")"
     },
     {
       "imdbId": "nm0495020",
       "name": "Barbara Leake",
       "roles": [
         "Mrs. O'Hara"
-      ]
+      ],
+      "notes": "(segments \"Overarching story at farmhouse\", \"The Christmas Party\")"
     },
     {
       "imdbId": "nm0584194",
       "name": "Ralph Michael",
       "roles": [
         "Peter Cortland"
-      ]
+      ],
+      "notes": "(segment \"The Haunted Mirror\")"
     },
     {
       "imdbId": "nm0672909",
       "name": "Esme Percy",
       "roles": [
-        "Antique Dealer"
+        "Mr. Rutherford the Antique Dealer"
       ],
-      "notes": "(as Esmé Percy)"
+      "notes": "(segment \"The Haunted Mirror\") (as Esmé Percy)"
     },
     {
       "imdbId": "nm0705509",
       "name": "Basil Radford",
       "roles": [
         "George Parratt"
-      ]
+      ],
+      "notes": "(segment \"The Golfer's Story\")"
     },
     {
       "imdbId": "nm0915614",
       "name": "Naunton Wayne",
       "roles": [
         "Larry Potter"
-      ]
+      ],
+      "notes": "(segment \"The Golfer's Story\")"
     },
     {
       "imdbId": "nm0116998",
       "name": "Peggy Bryan",
       "roles": [
         "Mary Lee"
-      ]
+      ],
+      "notes": "(segment \"The Golfer's Story\")"
     },
     {
       "imdbId": "nm0420011",
       "name": "Allan Jeayes",
       "roles": [
         "Maurice Olcott"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0714878",
       "name": "Michael Redgrave",
       "roles": [
         "Maxwell Frere"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0919545",
       "name": "Elisabeth Welch",
       "roles": [
         "Beulah"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0694403",
       "name": "Hartley Power",
       "roles": [
         "Sylvester Kee"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0475046",
       "name": "Magda Kun",
       "roles": [
         "Mitzi"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0550552",
       "name": "Garry Marsh",
       "roles": [
         "Harry Parker"
-      ]
+      ],
+      "notes": "(segment \"The Ventriloquist's Dummy\")"
     },
     {
       "imdbId": "nm0300512",
@@ -208,19 +231,19 @@
       "roles": [
         "Mrs. Craig"
       ],
-      "notes": "(as Renèe Gadd)"
+      "notes": "(segment \"Overarching story at farmhouse\") (as Renèe Gadd)"
     }
   ],
   "writers": [
     {
       "imdbId": "nm0047786",
       "name": "John Baines",
-      "notes": "screen play &"
+      "notes": "screenplay &"
     },
     {
       "imdbId": "nm0534191",
       "name": "Angus MacPhail",
-      "notes": "screen play"
+      "notes": "screenplay (segment \"Christmas Party\")"
     },
     {
       "imdbId": "nm0165021",
@@ -230,12 +253,12 @@
     {
       "imdbId": "nm0920229",
       "name": "H.G. Wells",
-      "notes": "based on original stories by &"
+      "notes": "based on original stories by (segment \"Golfing\") &"
     },
     {
       "imdbId": "nm0072478",
       "name": "E.F. Benson",
-      "notes": "based on original stories by &"
+      "notes": "based on original stories by (segment \"The Hoarse Driver\") &"
     },
     {
       "imdbId": "nm0047786",
@@ -246,6 +269,16 @@
       "imdbId": "nm0534191",
       "name": "Angus MacPhail",
       "notes": "based on original stories by"
+    },
+    {
+      "imdbId": "nm0213136",
+      "name": "Basil Dearden",
+      "notes": "writer (segment \"The Hoarse Driver\")"
+    },
+    {
+      "imdbId": "nm0357607",
+      "name": "Robert Hamer",
+      "notes": "writer (segment \"Mirror\")"
     }
   ],
   "releaseDateCountry": "Finland"

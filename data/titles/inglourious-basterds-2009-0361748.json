@@ -11,14 +11,14 @@
     "Germany"
   ],
   "genres": [
-    "Adventure",
     "Drama",
     "War"
   ],
   "directors": [
     {
       "imdbId": "nm0000233",
-      "name": "Quentin Tarantino"
+      "name": "Quentin Tarantino",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -33,7 +33,7 @@
       "imdbId": "nm0491259",
       "name": "Mélanie Laurent",
       "roles": [
-        "Shosanna Dreyfus"
+        "Shosanna"
       ]
     },
     {
