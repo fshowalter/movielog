@@ -12,15 +12,14 @@
     "United States"
   ],
   "genres": [
-    "Action",
     "Crime",
-    "Drama",
     "Thriller"
   ],
   "directors": [
     {
       "imdbId": "nm0000759",
-      "name": "Paul Thomas Anderson"
+      "name": "Paul Thomas Anderson",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -74,12 +73,11 @@
       ]
     },
     {
-      "imdbId": "nm17701772",
-      "name": "Dijon Duenas",
+      "imdbId": "nm12150795",
+      "name": "Dijon",
       "roles": [
         "Talleyrand"
-      ],
-      "notes": "(as Dijon)"
+      ]
     },
     {
       "imdbId": "nm2897664",

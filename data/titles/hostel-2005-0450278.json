@@ -7,8 +7,8 @@
   "year": "2005",
   "releaseDate": "2005-08-31",
   "countries": [
-    "United States",
-    "Czech Republic"
+    "Czech Republic",
+    "United States"
   ],
   "genres": [
     "Horror"
@@ -36,10 +36,11 @@
     },
     {
       "imdbId": "nm1898448",
-      "name": "Eythor Gudjonsson",
+      "name": "Eyþór Guðjónsson",
       "roles": [
         "Oli"
-      ]
+      ],
+      "notes": "(as Eythor Gudjonsson)"
     },
     {
       "imdbId": "nm1319676",
@@ -171,10 +172,11 @@
     },
     {
       "imdbId": "nm0990068",
-      "name": "Radomil Uhlir",
+      "name": "Radomil Uhlíř",
       "roles": [
         "The Stoned Manager"
-      ]
+      ],
+      "notes": "(as Radomil Uhlir)"
     },
     {
       "imdbId": "nm1932496",
@@ -313,10 +315,11 @@
     },
     {
       "imdbId": "nm0361526",
-      "name": "Miroslav Hanus",
+      "name": "Miroslav Hanuš",
       "roles": [
         "The Nasty Police Officer"
-      ]
+      ],
+      "notes": "(as Miroslav Hanus)"
     },
     {
       "imdbId": "nm0625247",
@@ -441,6 +444,6 @@
       "notes": "written by"
     }
   ],
-  "runtimeMinutes": 94,
+  "runtimeMinutes": 93,
   "releaseDateCountry": "United States"
 }

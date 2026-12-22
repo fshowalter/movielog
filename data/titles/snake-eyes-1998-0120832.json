@@ -23,105 +23,6 @@
   ],
   "performers": [
     {
-      "imdbId": "nm0485111",
-      "name": "Sylvain Landry",
-      "roles": [
-        "Remote Producer"
-      ]
-    },
-    {
-      "imdbId": "nm0000115",
-      "name": "Nicolas Cage",
-      "roles": [
-        "Rick Santoro"
-      ]
-    },
-    {
-      "imdbId": "nm0000641",
-      "name": "Gary Sinise",
-      "roles": [
-        "Kevin Dunne"
-      ]
-    },
-    {
-      "imdbId": "nm0001334",
-      "name": "John Heard",
-      "roles": [
-        "Gilbert Powell"
-      ]
-    },
-    {
-      "imdbId": "nm0001303",
-      "name": "Carla Gugino",
-      "roles": [
-        "Julia Costello"
-      ]
-    },
-    {
-      "imdbId": "nm0789976",
-      "name": "Stan Shaw",
-      "roles": [
-        "Lincoln Tyler"
-      ]
-    },
-    {
-      "imdbId": "nm0242656",
-      "name": "Kevin Dunn",
-      "roles": [
-        "Lou Logan"
-      ]
-    },
-    {
-      "imdbId": "nm0728346",
-      "name": "Michael Rispoli",
-      "roles": [
-        "Jimmy George"
-      ]
-    },
-    {
-      "imdbId": "nm0264603",
-      "name": "Joel Fabiani",
-      "roles": [
-        "Charles Kirkland"
-      ]
-    },
-    {
-      "imdbId": "nm0350079",
-      "name": "Luis Guzmán",
-      "roles": [
-        "Cyrus"
-      ],
-      "notes": "(as Luis Guzman)"
-    },
-    {
-      "imdbId": "nm0383371",
-      "name": "David Anthony Higgins",
-      "roles": [
-        "Ned Campbell"
-      ]
-    },
-    {
-      "imdbId": "nm0823563",
-      "name": "Mike Starr",
-      "roles": [
-        "Walt McGahn"
-      ]
-    },
-    {
-      "imdbId": "nm0876645",
-      "name": "Tamara Tunie",
-      "roles": [
-        "Anthea"
-      ]
-    },
-    {
-      "imdbId": "nm0956268",
-      "name": "Chip Zien",
-      "roles": [
-        "Mickey Alter"
-      ]
-    },
-    {
       "imdbId": "nm0060258",
       "name": "Michaella Bassey",
       "roles": [
@@ -140,6 +41,13 @@
       "name": "Jernard Burks",
       "roles": [
         "Tyler's Bodyguard"
+      ]
+    },
+    {
+      "imdbId": "nm0000115",
+      "name": "Nicolas Cage",
+      "roles": [
+        "Rick Santoro"
       ]
     },
     {
@@ -196,7 +104,8 @@
       "name": "Frédérick De Grandpré",
       "roles": [
         "College Boy #1"
-      ]
+      ],
+      "notes": "(as Frédérick DeGrandpré)"
     },
     {
       "imdbId": "nm0217746",
@@ -205,6 +114,20 @@
         "College Boy #4"
       ],
       "notes": "(as Sebastien Delorme)"
+    },
+    {
+      "imdbId": "nm0242656",
+      "name": "Kevin Dunn",
+      "roles": [
+        "Lou Logan"
+      ]
+    },
+    {
+      "imdbId": "nm0264603",
+      "name": "Joel Fabiani",
+      "roles": [
+        "Charles Kirkland"
+      ]
     },
     {
       "imdbId": "nm0282744",
@@ -242,6 +165,21 @@
       ]
     },
     {
+      "imdbId": "nm0001303",
+      "name": "Carla Gugino",
+      "roles": [
+        "Julia Costello"
+      ]
+    },
+    {
+      "imdbId": "nm0350079",
+      "name": "Luis Guzmán",
+      "roles": [
+        "Cyrus"
+      ],
+      "notes": "(as Luis Guzman)"
+    },
+    {
       "imdbId": "nm0353810",
       "name": "Dean Hagopian",
       "roles": [
@@ -249,10 +187,24 @@
       ]
     },
     {
+      "imdbId": "nm0001334",
+      "name": "John Heard",
+      "roles": [
+        "Gilbert Powell"
+      ]
+    },
+    {
       "imdbId": "nm0374757",
       "name": "Jayne Heitmeyer",
       "roles": [
         "Serena"
+      ]
+    },
+    {
+      "imdbId": "nm0383371",
+      "name": "David Anthony Higgins",
+      "roles": [
+        "Ned Campbell"
       ]
     },
     {
@@ -274,6 +226,13 @@
       "name": "Guy Kelada",
       "roles": [
         "Blue Shirt"
+      ]
+    },
+    {
+      "imdbId": "nm0485111",
+      "name": "Sylvain Landry",
+      "roles": [
+        "Remote Producer"
       ]
     },
     {
@@ -314,19 +273,19 @@
       ]
     },
     {
-      "imdbId": "nm0571626",
-      "name": "William J. McKeon III",
-      "roles": [
-        "Anthea's Cameraman"
-      ]
-    },
-    {
       "imdbId": "nm0567370",
       "name": "Patrick McDade",
       "roles": [
         "Lawyer"
       ],
       "notes": "(as Patrick F. McDade)"
+    },
+    {
+      "imdbId": "nm0571626",
+      "name": "William J. McKeon III",
+      "roles": [
+        "Anthea's Cameraman"
+      ]
     },
     {
       "imdbId": "nm0574513",
@@ -375,6 +334,28 @@
       "name": "Jacynthe René",
       "roles": [
         "Couple #1"
+      ],
+      "notes": "(as Jacynthe Rene)"
+    },
+    {
+      "imdbId": "nm0728346",
+      "name": "Michael Rispoli",
+      "roles": [
+        "Jimmy George"
+      ]
+    },
+    {
+      "imdbId": "nm0789976",
+      "name": "Stan Shaw",
+      "roles": [
+        "Lincoln Tyler"
+      ]
+    },
+    {
+      "imdbId": "nm0000641",
+      "name": "Gary Sinise",
+      "roles": [
+        "Kevin Dunne"
       ]
     },
     {
@@ -382,6 +363,13 @@
       "name": "Stephen Spreekmeester",
       "roles": [
         "College Boy #3"
+      ]
+    },
+    {
+      "imdbId": "nm0823563",
+      "name": "Mike Starr",
+      "roles": [
+        "Walt McGahn"
       ]
     },
     {
@@ -399,7 +387,14 @@
       ]
     },
     {
-      "imdbId": "nm0924039",
+      "imdbId": "nm0876645",
+      "name": "Tamara Tunie",
+      "roles": [
+        "Anthea"
+      ]
+    },
+    {
+      "imdbId": "nm7766873",
       "name": "Jim Whelan",
       "roles": [
         "Mayor"
@@ -422,11 +417,19 @@
       ]
     },
     {
+      "imdbId": "nm0956268",
+      "name": "Chip Zien",
+      "roles": [
+        "Mickey Alter"
+      ]
+    },
+    {
       "imdbId": "nm0221248",
       "name": "Gerard Max Desilus",
       "roles": [
         "Tyler's Party Crash Guy"
-      ]
+      ],
+      "notes": "(as Gerard Max Désilus)"
     }
   ],
   "writers": [

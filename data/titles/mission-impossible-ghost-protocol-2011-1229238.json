@@ -9,10 +9,9 @@
   "countries": [
     "United States",
     "United Arab Emirates",
-    "Russia",
     "Canada",
-    "Czech Republic",
-    "India"
+    "India",
+    "Russia"
   ],
   "genres": [
     "Action",
@@ -133,10 +132,11 @@
     },
     {
       "imdbId": "nm0974339",
-      "name": "Pavel Bezdek",
+      "name": "Pavel Bezděk",
       "roles": [
         "Prison Guard"
-      ]
+      ],
+      "notes": "(as Pavel Bezdek)"
     },
     {
       "imdbId": "nm0073231",
@@ -155,7 +155,7 @@
     },
     {
       "imdbId": "nm0470133",
-      "name": "Jiri Kraus",
+      "name": "Jiří Kraus",
       "roles": [
         "Control Room Guard"
       ],
@@ -370,11 +370,6 @@
     }
   ],
   "writers": [
-    {
-      "imdbId": "nm0312367",
-      "name": "Bruce Geller",
-      "notes": "television series \"Mission: Impossible\""
-    },
     {
       "imdbId": "nm0032227",
       "name": "Josh Appelbaum",

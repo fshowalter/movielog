@@ -16,7 +16,8 @@
   "directors": [
     {
       "imdbId": "nm0124877",
-      "name": "David Butler"
+      "name": "David Butler",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -46,8 +47,9 @@
       "imdbId": "nm0000014",
       "name": "Olivia de Havilland",
       "roles": [
-        "Olivia de Havilland"
-      ]
+        "Olivia deHavilland"
+      ],
+      "notes": "(as Olivia deHavilland)"
     },
     {
       "imdbId": "nm0001224",
@@ -163,6 +165,13 @@
       ]
     },
     {
+      "imdbId": "nm0005066",
+      "name": "Spike Jones",
+      "roles": [
+        "Leader of His City Slickers"
+      ]
+    },
+    {
       "imdbId": "nm1320170",
       "name": "Spike Jones and His City Slickers",
       "roles": [
@@ -170,10 +179,45 @@
       ]
     },
     {
-      "imdbId": "nm0005066",
-      "name": "Spike Jones",
+      "imdbId": "nm18460490",
+      "name": "Johnny Beard",
       "roles": [
-        "Leader of His City Slickers"
+        "Bit"
+      ]
+    },
+    {
+      "imdbId": "nm18460487",
+      "name": "B. Ellis",
+      "roles": [
+        "Dancer"
+      ]
+    },
+    {
+      "imdbId": "nm18460489",
+      "name": "Bobby Johnson",
+      "roles": [
+        "Dancer"
+      ]
+    },
+    {
+      "imdbId": "nm18460491",
+      "name": "Henry Roberts",
+      "roles": [
+        "Dancer"
+      ]
+    },
+    {
+      "imdbId": "nm18460485",
+      "name": "Johnny Thomas",
+      "roles": [
+        "Dancer"
+      ]
+    },
+    {
+      "imdbId": "nm18460488",
+      "name": "Dorothy Wooten",
+      "roles": [
+        "Dancer"
       ]
     }
   ],
@@ -181,17 +225,17 @@
     {
       "imdbId": "nm0659085",
       "name": "Norman Panama",
-      "notes": "screen play &"
+      "notes": "screenplay &"
     },
     {
       "imdbId": "nm0291035",
       "name": "Melvin Frank",
-      "notes": "screen play and"
+      "notes": "screenplay and"
     },
     {
       "imdbId": "nm0449462",
       "name": "James V. Kern",
-      "notes": "screen play"
+      "notes": "screenplay"
     },
     {
       "imdbId": "nm0293388",

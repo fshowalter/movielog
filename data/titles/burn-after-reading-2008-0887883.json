@@ -21,11 +21,13 @@
   "directors": [
     {
       "imdbId": "nm0001053",
-      "name": "Ethan Coen"
+      "name": "Ethan Coen",
+      "notes": "directed by"
     },
     {
       "imdbId": "nm0001054",
-      "name": "Joel Coen"
+      "name": "Joel Coen",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -254,7 +256,7 @@
       "imdbId": "nm0000551",
       "name": "Dermot Mulroney",
       "roles": [
-        "Star of \"Coming Up Daisy\""
+        "Star of 'Coming Up Daisy'"
       ]
     },
     {

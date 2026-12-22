@@ -7,7 +7,8 @@
   "year": "2014",
   "releaseDate": "2014-05-30",
   "countries": [
-    "United States"
+    "United States",
+    "Canada"
   ],
   "genres": [
     "Action",
@@ -18,11 +19,13 @@
   "directors": [
     {
       "imdbId": "nm0520488",
-      "name": "Phil Lord"
+      "name": "Phil Lord",
+      "notes": "directed by"
     },
     {
       "imdbId": "nm0588087",
-      "name": "Christopher Miller"
+      "name": "Christopher Miller",
+      "notes": "directed by"
     }
   ],
   "performers": [

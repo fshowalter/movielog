@@ -18,7 +18,8 @@
   "directors": [
     {
       "imdbId": "nm0000600",
-      "name": "Sam Raimi"
+      "name": "Sam Raimi",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -89,13 +90,6 @@
       ]
     },
     {
-      "imdbId": "nm0936004",
-      "name": "Snowy Winters",
-      "roles": [
-        "Dancer"
-      ]
-    },
-    {
       "imdbId": "nm0009240",
       "name": "Sol Abrams",
       "roles": [
@@ -109,6 +103,14 @@
       "roles": [
         "Fake Shemp"
       ]
+    },
+    {
+      "imdbId": "nm0000600",
+      "name": "Sam Raimi",
+      "roles": [
+        "Fake Shemp"
+      ],
+      "notes": "(as Roc Sandstorm)"
     },
     {
       "imdbId": "nm0818547",

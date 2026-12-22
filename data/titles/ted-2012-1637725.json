@@ -15,7 +15,8 @@
   "directors": [
     {
       "imdbId": "nm0532235",
-      "name": "Seth MacFarlane"
+      "name": "Seth MacFarlane",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -389,6 +390,11 @@
     {
       "imdbId": "nm0532235",
       "name": "Seth MacFarlane",
+      "notes": "story by"
+    },
+    {
+      "imdbId": "nm0532235",
+      "name": "Seth MacFarlane",
       "notes": "screenplay by &"
     },
     {
@@ -400,11 +406,6 @@
       "imdbId": "nm1273397",
       "name": "Wellesley Wild",
       "notes": "screenplay by"
-    },
-    {
-      "imdbId": "nm0532235",
-      "name": "Seth MacFarlane",
-      "notes": "story by"
     }
   ],
   "runtimeMinutes": 106,

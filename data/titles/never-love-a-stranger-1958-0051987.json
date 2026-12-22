@@ -17,7 +17,8 @@
   "directors": [
     {
       "imdbId": "nm0828720",
-      "name": "Robert Stevens"
+      "name": "Robert Stevens",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -108,19 +109,19 @@
   ],
   "writers": [
     {
+      "imdbId": "nm0730356",
+      "name": "Harold Robbins",
+      "notes": "screenplay &"
+    },
+    {
       "imdbId": "nm1129497",
       "name": "Richard Day",
-      "notes": "screenplay"
+      "notes": "screenplay &"
     },
     {
       "imdbId": "nm0730356",
       "name": "Harold Robbins",
-      "notes": "novel"
-    },
-    {
-      "imdbId": "nm0730356",
-      "name": "Harold Robbins",
-      "notes": "screenplay"
+      "notes": "novel: \"Never Love a Stranger\" - 1948"
     }
   ],
   "runtimeMinutes": 91,

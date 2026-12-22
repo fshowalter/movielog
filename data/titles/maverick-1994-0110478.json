@@ -18,7 +18,8 @@
   "directors": [
     {
       "imdbId": "nm0001149",
-      "name": "Richard Donner"
+      "name": "Richard Donner",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -76,7 +77,7 @@
       "name": "Geoffrey Lewis",
       "roles": [
         "Matthew Wicker",
-        "Eugene, Banker"
+        "Eugene - Banker"
       ]
     },
     {
@@ -90,7 +91,7 @@
       "imdbId": "nm0000445",
       "name": "Dan Hedaya",
       "roles": [
-        "Twitchy, Riverboat Poker Player"
+        "Twitchy - Riverboat Poker Player"
       ]
     },
     {
@@ -226,7 +227,7 @@
       "imdbId": "nm0795682",
       "name": "Lauren Shuler Donner",
       "roles": [
-        "Mrs. D., Bathhouse Maid"
+        "Mrs. D. - Bathhouse Maid"
       ],
       "notes": "(as Lauren Shuler-Donner)"
     },
@@ -414,12 +415,6 @@
       "roles": [
         "Riverboat Poker Player"
       ]
-    },
-    {
-      "imdbId": "nm1106876",
-      "name": "Sam Dolan",
-      "roles": [],
-      "notes": "(unconfirmed)"
     }
   ],
   "writers": [

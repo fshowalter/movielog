@@ -18,8 +18,7 @@
   "directors": [
     {
       "imdbId": "nm0346436",
-      "name": "Val Guest",
-      "notes": "directed by"
+      "name": "Val Guest"
     }
   ],
   "performers": [
@@ -97,19 +96,19 @@
   ],
   "writers": [
     {
-      "imdbId": "nm0861304",
-      "name": "Ronald Scott Thorn",
-      "notes": "based on the novel \"The Full Treatment\" by"
-    },
-    {
       "imdbId": "nm0346436",
       "name": "Val Guest",
-      "notes": "screenplay by and"
+      "notes": "screenplay by &"
     },
     {
       "imdbId": "nm0861304",
       "name": "Ronald Scott Thorn",
-      "notes": "screenplay by"
+      "notes": "screenplay by &"
+    },
+    {
+      "imdbId": "nm0861304",
+      "name": "Ronald Scott Thorn",
+      "notes": "based on the novel \"The Full treatment\" by"
     }
   ],
   "runtimeMinutes": 108,

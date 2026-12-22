@@ -173,7 +173,7 @@
       "imdbId": "nm1799614",
       "name": "Barbro Enberg",
       "roles": [
-        "Older lady"
+        "Äldre dam"
       ]
     },
     {
@@ -187,7 +187,7 @@
       "imdbId": "nm0304985",
       "name": "Yasmine Garbi",
       "roles": [
-        "Mimmi Wu"
+        "Miriam Wu"
       ]
     },
     {
@@ -208,7 +208,7 @@
       "imdbId": "nm1957593",
       "name": "Emil Almén",
       "roles": [
-        "Police officer"
+        "Polis i Dalarna"
       ]
     },
     {
@@ -222,14 +222,14 @@
       "imdbId": "nm0647528",
       "name": "Pale Olofsson",
       "roles": [
-        "Judge"
+        "Domare"
       ]
     },
     {
       "imdbId": "nm0706717",
       "name": "Mikael Rahm",
       "roles": [
-        "Editor"
+        "Bildredaktör"
       ]
     },
     {
@@ -243,14 +243,15 @@
       "imdbId": "nm0841152",
       "name": "Lennart R. Svensson",
       "roles": [
-        "Police officer in woods"
-      ]
+        "Polisman i skogen"
+      ],
+      "notes": "(as Lennart R Svensson)"
     },
     {
       "imdbId": "nm0879546",
       "name": "Karl Oscar Törnros",
       "roles": [
-        "Huligan #1"
+        "Huligan"
       ],
       "notes": "(as Carl Oscar Törnros)"
     },
@@ -258,36 +259,36 @@
       "imdbId": "nm1166542",
       "name": "Kalled Mustonen",
       "roles": [
-        "Huligan #2"
+        "Huligan"
       ]
     },
     {
       "imdbId": "nm3389306",
       "name": "Henrik Knutsson",
       "roles": [
-        "Huligan #3"
+        "Huligan"
       ]
     },
     {
       "imdbId": "nm1847197",
       "name": "Alexandra Pascalidou",
       "roles": [
-        "TV-reporter"
+        "Kvinnlig TV-reporter"
       ]
     },
     {
       "imdbId": "nm2138324",
       "name": "Tehilla Blad",
       "roles": [
-        "Young Lisbeth Salander"
+        "Ung Lisbeth Salander"
       ],
-      "notes": "(as Theilla Bladh)"
+      "notes": "(as Theilla Blad)"
     },
     {
       "imdbId": "nm3524025",
       "name": "Julia Sporre",
       "roles": [
-        "Young Harriet Vanger"
+        "Ung Harriet Vanger"
       ]
     },
     {
@@ -315,25 +316,89 @@
       "imdbId": "nm2255334",
       "name": "Magnus Stenius",
       "roles": [
-        "Prison Guard"
+        "Fängelsevakt"
+      ]
+    },
+    {
+      "imdbId": "nm19230132",
+      "name": "Jesper Larsson",
+      "roles": [
+        "Ung Mikael Blomkvist"
+      ]
+    },
+    {
+      "imdbId": "nm3524283",
+      "name": "Linn Björlund",
+      "roles": [
+        "Ung Anita Vanger"
+      ]
+    },
+    {
+      "imdbId": "nm0634935",
+      "name": "Linus Nord",
+      "roles": [
+        "Ung Martin Vanger"
+      ]
+    },
+    {
+      "imdbId": "nm19230131",
+      "name": "Ann Blomqvist",
+      "roles": [
+        "Henriks husfru"
+      ]
+    },
+    {
+      "imdbId": "nm3149229",
+      "name": "Sofia Brattwall",
+      "roles": [
+        "Våldtäktsoffer"
+      ]
+    },
+    {
+      "imdbId": "nm3897882",
+      "name": "Pablo Torres Boza",
+      "roles": [
+        "Sheep Wrangler"
+      ]
+    },
+    {
+      "imdbId": "nm3896831",
+      "name": "Darren J. Davenport",
+      "roles": [
+        "Sheep Wrangler"
+      ],
+      "notes": "(as Darren J Davenport)"
+    },
+    {
+      "imdbId": "nm3881378",
+      "name": "Garreth Howard Jones",
+      "roles": [
+        "Sheep Wrangler"
+      ]
+    },
+    {
+      "imdbId": "nm3896464",
+      "name": "Jesus Florido Benitez",
+      "roles": [
+        "Sheep Wrangler"
       ]
     }
   ],
   "writers": [
     {
-      "imdbId": "nm1064048",
-      "name": "Nikolaj Arcel",
-      "notes": "screenplay"
+      "imdbId": "nm2297183",
+      "name": "Stieg Larsson",
+      "notes": "based on the novel by"
     },
     {
       "imdbId": "nm1065452",
       "name": "Rasmus Heisterberg",
-      "notes": "screenplay"
+      "notes": "screenplay &"
     },
     {
-      "imdbId": "nm2297183",
-      "name": "Stieg Larsson",
-      "notes": "novel"
+      "imdbId": "nm1064048",
+      "name": "Nikolaj Arcel",
+      "notes": "screenplay"
     }
   ],
   "runtimeMinutes": 152,

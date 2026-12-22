@@ -16,31 +16,38 @@
   "directors": [
     {
       "imdbId": "nm0113284",
-      "name": "Clarence Brown"
+      "name": "Clarence Brown",
+      "notes": "directed by (segment \"Texas\")"
     },
     {
       "imdbId": "nm0366942",
-      "name": "Don Hartman"
+      "name": "Don Hartman",
+      "notes": "directed by (segment \"Four Eyes\")"
     },
     {
       "imdbId": "nm0836328",
-      "name": "John Sturges"
+      "name": "John Sturges",
+      "notes": "directed by (segment \"The Lady and the Census Taker\")"
     },
     {
       "imdbId": "nm0861703",
-      "name": "Richard Thorpe"
+      "name": "Richard Thorpe",
+      "notes": "directed by (segment \"Interruptions, Interruptions\")"
     },
     {
       "imdbId": "nm0896533",
-      "name": "Charles Vidor"
+      "name": "Charles Vidor",
+      "notes": "directed by (segment \"Rosika the Rose\")"
     },
     {
       "imdbId": "nm0918659",
-      "name": "Don Weis"
+      "name": "Don Weis",
+      "notes": "directed by (segment \"Letters from Korea\")"
     },
     {
       "imdbId": "nm0920074",
-      "name": "William A. Wellman"
+      "name": "William A. Wellman",
+      "notes": "directed by (segment \"Minister in Washington\")"
     }
   ],
   "performers": [
@@ -49,21 +56,24 @@
       "name": "Ethel Barrymore",
       "roles": [
         "Mrs. Brian Patrick Riordan"
-      ]
+      ],
+      "notes": "(segment \"The Lady and the Cencus Taker\")"
     },
     {
       "imdbId": "nm0105462",
       "name": "Keefe Brasselle",
       "roles": [
         "Sgt. Maxie Klein"
-      ]
+      ],
+      "notes": "(segment \"Letter from Korea\")"
     },
     {
       "imdbId": "nm0000011",
       "name": "Gary Cooper",
       "roles": [
         "Texas"
-      ]
+      ],
+      "notes": "(segment \"Texas a.k.a. The Lone Star\")"
     },
     {
       "imdbId": "nm0004864",
@@ -71,98 +81,111 @@
       "roles": [
         "Miss Coleman"
       ],
-      "notes": "(as Nancy Davis)"
+      "notes": "(segment \"Four Eyes\") (as Nancy Davis)"
     },
     {
       "imdbId": "nm0004496",
       "name": "Van Johnson",
       "roles": [
         "Rev. Adam Burch"
-      ]
+      ],
+      "notes": "(segment \"Minister in Washington\")"
     },
     {
       "imdbId": "nm0000037",
       "name": "Gene Kelly",
       "roles": [
         "Icarus Xenophon"
-      ]
+      ],
+      "notes": "(segment \"Rosika the Rose\")"
     },
     {
       "imdbId": "nm0001463",
       "name": "Janet Leigh",
       "roles": [
         "Rosa Szabo"
-      ]
+      ],
+      "notes": "(segment \"Rosika the Rose\")"
     },
     {
       "imdbId": "nm0537685",
       "name": "Marjorie Main",
       "roles": [
         "Mrs. Wrenley"
-      ]
+      ],
+      "notes": "(segment \"Letter from Korea\")"
     },
     {
       "imdbId": "nm0545298",
       "name": "Fredric March",
       "roles": [
         "Joe Esposito"
-      ]
+      ],
+      "notes": "(segment \"Four Eyes\")"
     },
     {
       "imdbId": "nm0614278",
       "name": "George Murphy",
       "roles": [
         "Mr. Callaghan"
-      ]
+      ],
+      "notes": "(segment \"The Lady and the Cencus Taker\")"
     },
     {
       "imdbId": "nm0001635",
       "name": "William Powell",
       "roles": [
         "Professor"
-      ]
+      ],
+      "notes": "(segment \"Interruptions, Interruptions\")"
     },
     {
       "imdbId": "nm0757064",
       "name": "S.Z. Sakall",
       "roles": [
         "Stefan Szabo"
-      ]
+      ],
+      "notes": "(segment \"Rosika the Rose\")"
     },
     {
       "imdbId": "nm0832011",
       "name": "Lewis Stone",
       "roles": [
         "Church Sexton"
-      ]
+      ],
+      "notes": "(segment \"Minister in Washington\")"
     },
     {
       "imdbId": "nm0926235",
       "name": "James Whitmore",
       "roles": [
         "Mr. Stacey"
-      ]
+      ],
+      "notes": "(segment \"Interruptions, Interruptions\")"
     },
     {
       "imdbId": "nm0943978",
       "name": "Keenan Wynn",
       "roles": [
         "Michael Fisher"
-      ]
+      ],
+      "notes": "(segment \"The Lady and the Cencus Taker\")"
     },
     {
       "imdbId": "nm0000748",
       "name": "Leon Ames",
       "roles": [
         "Secret Service Man"
-      ]
+      ],
+      "notes": "(segment \"Minister in Washington\")"
     },
     {
       "imdbId": "nm0164650",
       "name": "Angela Clarke",
       "roles": [
         "Mama Esposito"
-      ]
+      ],
+      "notes": "(segment \"Four Eyes\")"
     },
     {
       "imdbId": "nm0404903",
@@ -170,81 +193,82 @@
       "roles": [
         "Joey Esposito"
       ],
-      "notes": "(as Bobby Hyatt)"
+      "notes": "(segment \"Four Eyes\") (as Bobby Hyatt)"
     },
     {
       "imdbId": "nm0573173",
       "name": "Sharon McManus",
       "roles": [
         "Sam Szabo"
-      ]
+      ],
+      "notes": "(segment \"Rosika the Rose\")"
     }
   ],
   "writers": [
     {
       "imdbId": "nm0770196",
       "name": "Dore Schary",
-      "notes": "story for picture by"
+      "notes": "story and idea"
     },
     {
       "imdbId": "nm0525067",
       "name": "William Ludwig",
-      "notes": "screen play by: episode one"
+      "notes": "screenplay (segment \"Interruptions, Interruptions\")"
     },
     {
       "imdbId": "nm0111696",
       "name": "Edgar Brooke",
-      "notes": "from a story by: episode one"
+      "notes": "story"
     },
     {
       "imdbId": "nm0222079",
       "name": "Helen Deutsch",
-      "notes": "screen play by: episode two"
+      "notes": "screenplay (segment \"The Lady and the Census Taker\")"
     },
     {
       "imdbId": "nm0159206",
       "name": "Ray Chordes",
-      "notes": "written by: episode three"
+      "notes": "screenplay"
     },
     {
       "imdbId": "nm0501973",
       "name": "Isobel Lennart",
-      "notes": "screen play by: episode four"
+      "notes": "screenplay (segment \"Rosika the Rose\")"
     },
     {
       "imdbId": "nm0186507",
       "name": "Claudia Cranston",
-      "notes": "from a story by: episode four"
+      "notes": "from a story by"
     },
     {
       "imdbId": "nm0729694",
       "name": "Allen Rivkin",
-      "notes": "written for the screen by: episode five"
+      "notes": "screenplay (segment \"Letter from Korea\")"
     },
     {
       "imdbId": "nm0772433",
       "name": "Lucille Schlossberg",
-      "notes": "from a story by: episode five (as Lucile Schlossberg)"
+      "notes": "story (as Lucile Schlossberg)"
     },
     {
       "imdbId": "nm0455510",
       "name": "Dorothy Kingsley",
-      "notes": "screen play by: episode six"
+      "notes": "screenplay (segment \"Texas a.k.a. Lone Star\")"
     },
     {
       "imdbId": "nm0770196",
       "name": "Dore Schary",
-      "notes": "written by: episode seven"
+      "notes": "screenplay (segment \"Minister in Washington\")"
     },
     {
       "imdbId": "nm0920216",
       "name": "George Wells",
-      "notes": "screen play by: episode eight"
+      "notes": "screenplay (segment \"Four Eyes\")"
     },
     {
       "imdbId": "nm0677744",
       "name": "Joseph Petracca",
-      "notes": "from a story by: episode eight"
+      "notes": "story"
     }
   ],
   "runtimeMinutes": 89,

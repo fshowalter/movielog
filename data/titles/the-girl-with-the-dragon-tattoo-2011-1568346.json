@@ -20,7 +20,8 @@
   "directors": [
     {
       "imdbId": "nm0000399",
-      "name": "David Fincher"
+      "name": "David Fincher",
+      "notes": "directed by"
     }
   ],
   "performers": [
@@ -507,14 +508,14 @@
   ],
   "writers": [
     {
+      "imdbId": "nm2297183",
+      "name": "Stieg Larsson",
+      "notes": "based on the book by"
+    },
+    {
       "imdbId": "nm0001873",
       "name": "Steven Zaillian",
       "notes": "screenplay by"
-    },
-    {
-      "imdbId": "nm2297183",
-      "name": "Stieg Larsson",
-      "notes": "novel \"Män som hatar kvinnor\""
     }
   ],
   "releaseDateCountry": "United States"
