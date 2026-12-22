@@ -45,15 +45,18 @@ def _build_director(
             "after": get_nested_value(paginated_credits, ["pageInfo", "endCursor"]),
             "nameId": imdb_id,
             "includeUserRating": False,
+            "excludedGenres": [],
+            "includedGenres": [],
             "locale": "en-US",
             "order": "DESC",
             "isProPage": False,
+            "projectStatus": ["PREVIOUS"],
             "category": DIRECTOR_CREDIT_CATEGORY,
         }
 
         query_extensions = {
             "persistedQuery": {
-                "sha256Hash": "e498be2cfdef7b2902c565d1bcf9156285b2941c0ff68e7625141560dd09f3a1",
+                "sha256Hash": "a22c0c819a24a0fcf7205aca3c773eef4bba72319f66a468b41e115781a9615e",
                 "version": 1,
             }
         }
