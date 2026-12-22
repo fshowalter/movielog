@@ -136,7 +136,7 @@ def call_graphql(
 
     query_extensions = json.dumps(extensions)
 
-    url = f"https://caching.graphql.imdb.com/?operationName={operation}&variables={query_variables}&extensions={query_extensions}"
+    url = f"https://api.graphql.imdb.com/?operationName={operation}&variables={query_variables}&extensions={query_extensions}"
 
     return imdb_http.get_graphql_data(imdb_session, url)
 

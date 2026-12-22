@@ -69,6 +69,9 @@ def get_session(get_token: GetToken) -> ImdbSession:
 def session_get(session: requests.Session, url: str, *, json: bool = False) -> requests.Response:
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:151.0) Gecko/20100101 Firefox/151.0",  # noqa: E501
+        "Accept": "application/graphql+json, application/json",
+        "Content-Type": "application/json",
+        "x-imdb-client-name": "imdb-web-next-localized",
         "Accept-Language": "en-US,en;q=0.9",
     }
 
