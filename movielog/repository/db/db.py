@@ -78,7 +78,7 @@ def execute_many(ddl: str, parameter_seq: Sequence[Mapping[str, Any]]) -> None:
         connection.executemany(ddl, parameter_seq)
 
 
-def fetch_one(query: str, row_factory: RowFactory = sqlite3.Row) -> Any:
+def fetch_one(query: str, row_factory: RowFactory = sqlite3.Row) -> Any:  # ruff: ignore[ANN401]
     with connect() as connection:
         connection.row_factory = row_factory
         return connection.execute(query).fetchone()

@@ -284,7 +284,7 @@ def _add_review_credits(credit_index: _CreditIndex, repository_data: RepositoryD
 
 
 def _build_collection_index(repository_data: RepositoryData) -> _CollectionIndex:
-    collection_index = defaultdict(set)
+    collection_index: _CollectionIndex = defaultdict(set)
 
     for collection in repository_data.collections:
         reviewed_collection_titles = repository_data.reviews.keys() & collection.title_ids

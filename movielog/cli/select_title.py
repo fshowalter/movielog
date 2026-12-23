@@ -1,5 +1,5 @@
 import html
-from collections.abc import Iterable
+from collections.abc import Collection
 from typing import cast
 
 from prompt_toolkit.formatted_text import HTML, AnyFormattedText
@@ -58,7 +58,7 @@ def result_to_html_string(search_result: SearchResult) -> str:
     )
 
 
-def build_options(search_results: Iterable[SearchResult]) -> list[Option]:
+def build_options(search_results: Collection[SearchResult]) -> list[Option]:
     if not search_results:
         return [(None, "Search Again")]
 
