@@ -27,7 +27,7 @@ from movielog.utils.logging import logger
 
 
 def _build_watchlist_people() -> WatchlistPeople:
-    watchlist = {}
+    watchlist: WatchlistPeople = {}
 
     for watchlist_key in repository_api.WATCHLIST_PERSON_KINDS:
         watchlist[watchlist_key] = sorted(

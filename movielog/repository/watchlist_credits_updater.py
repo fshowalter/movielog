@@ -78,7 +78,7 @@ def _get_title_credits_from_name_pages_for_credit_kind(
         person = method_map[kind](imdb_session, imdb_id)
         filmographies.append(set(person.credits))
 
-    return set.intersection(*filmographies)
+    return set[TitleCredit].intersection(*filmographies)
 
 
 def _remove_watchlist_person_titles_not_in_given_title_credits(
