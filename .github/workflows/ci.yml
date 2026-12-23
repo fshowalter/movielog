@@ -30,7 +30,7 @@ jobs:
       - name: uv run ruff check
         run: uv run ruff check
 
-  mypy:
+  ty:
     runs-on: ubuntu-latest
 
     steps:
