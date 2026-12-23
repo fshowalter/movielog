@@ -25,7 +25,7 @@ _base_logger.configure(handlers=logger_handlers)
 
 
 class ExtendedLogger:
-    def __init__(self, _logger: loguru.Logger):  # ruff: ignore[ANN204]
+    def __init__(self, _logger: loguru.Logger) -> None:
         self.logger = _logger
 
     def log(self, message: str, *args: Any, **kwargs: Any) -> None:  # ruff: ignore[ANN401]
