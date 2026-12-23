@@ -25,10 +25,10 @@ _base_logger.configure(handlers=logger_handlers)
 
 
 class ExtendedLogger:
-    def __init__(self, _logger: loguru.Logger):
+    def __init__(self, _logger: loguru.Logger):  # ruff: ignore[ANN204]
         self.logger = _logger
 
-    def log(self, message: str, *args: Any, **kwargs: Any) -> None:
+    def log(self, message: str, *args: Any, **kwargs: Any) -> None:  # ruff: ignore[ANN401]
         message_with_color = message
 
         if message.startswith("==== "):

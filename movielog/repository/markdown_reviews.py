@@ -18,7 +18,7 @@ FOLDER_NAME = "reviews"
 FM_REGEX = re.compile(r"^-{3,}\s*$", re.MULTILINE)
 
 
-def _represent_none(self: Any, _: Any) -> Any:
+def _represent_none(self: Any, _: Any) -> Any:  # ruff: ignore[ANN401]
     return self.represent_scalar("tag:yaml.org,2002:null", "")
 
 

@@ -27,7 +27,7 @@ class MarkdownViewing(TypedDict):
     mediumNotes: str | None
 
 
-def _represent_none(self: Any, _: Any) -> Any:
+def _represent_none(self: Any, _: Any) -> Any:  # ruff: ignore[ANN401]
     return self.represent_scalar("tag:yaml.org,2002:null", "null")
 
 
