@@ -3,7 +3,7 @@
   "extends": ["config:best-practices"],
   "rangeStrategy": "pin",
   "prHourlyLimit": 0,
-  "prConcurrentLimit": 0,
+  "prConcurrentLimit": 1,
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["at any time"]
