@@ -22,7 +22,7 @@ package = true
 movielog = "movielog.cli.main:prompt"
 
 [dependency-groups]
-dev = ["pytest==9.2.0", "ruff==0.17.8", "ty>=1.5.0"]
+dev = ["pytest==9.2.0", "ruff==0.17.8", "ty==1.5.0"]
 
 [tool.ruff]
 # Ruff config: https://docs.astral.sh/ruff/settings
