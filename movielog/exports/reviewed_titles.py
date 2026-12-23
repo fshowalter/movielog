@@ -88,12 +88,15 @@ def _build_imdb_id_matcher(
 
 
 def _build_json_more_reviews(
-    review: repository_api.Review,
-    repository_data: RepositoryData,
+    review: repository_api.Review, repository_data: RepositoryData, title_slugs_to_exclude: set[str]
 ) -> list[str]:
+    filtered_titles = filter(
+        lambda title: title.slug not in title_slugs_to_exclude, repository_data.reviewed_titles
+    )
+
     sliced_titles = _slice_list(
         source_list=sorted(
-            repository_data.reviewed_titles,
+            filtered_titles,
             key=lambda title: title.sort_title,
         ),
         matcher=_build_imdb_id_matcher(review.imdb_id),
@@ -177,6 +180,23 @@ def _build_json_more_collections(
     return more_collections
 
 
+def _build_title_slugs_to_exclude_from_more_movies(
+    more_cast_and_crew: list[_JsonMoreCastAndCrewMember],
+    more_collections: list[_JsonMoreCollection],
+) -> set[str]:
+    title_slugs = set[str]()
+
+    for cast_and_crew_member in more_cast_and_crew:
+        for title in cast_and_crew_member["titles"]:
+            title_slugs.add(title)
+
+    for collection in more_collections:
+        for title in collection["titles"]:
+            title_slugs.add(title)
+
+    return title_slugs
+
+
 def _build_json_reviewed_title(
     review: repository_api.Review,
     repository_data: RepositoryData,
@@ -194,6 +214,16 @@ def _build_json_reviewed_title(
     most_recent_viewing = max(
         [viewing for viewing in viewings if viewing.date == review.date],
         key=lambda viewing: viewing.sequence,
+    )
+
+    more_cast_and_crew = _build_json_more_cast_and_crew(
+        review=review, credit_index=credit_index, repository_data=repository_data
+    )
+
+    more_collections = _build_json_more_collections(
+        review=review,
+        collection_index=collection_index,
+        repository_data=repository_data,
     )
 
     return _JsonReviewedTitle(
@@ -215,15 +245,15 @@ def _build_json_reviewed_title(
         principalCastNames=[
             performer.name for index, performer in enumerate(title.performers) if index < 4
         ],
-        moreCastAndCrew=_build_json_more_cast_and_crew(
-            review=review, credit_index=credit_index, repository_data=repository_data
-        ),
-        moreCollections=_build_json_more_collections(
+        moreCastAndCrew=more_cast_and_crew,
+        moreCollections=more_collections,
+        moreReviews=_build_json_more_reviews(
             review=review,
-            collection_index=collection_index,
             repository_data=repository_data,
+            title_slugs_to_exclude=_build_title_slugs_to_exclude_from_more_movies(
+                more_cast_and_crew, more_collections
+            ),
         ),
-        moreReviews=_build_json_more_reviews(review=review, repository_data=repository_data),
         viewings=[viewing.sequence for viewing in viewings],
     )
 
