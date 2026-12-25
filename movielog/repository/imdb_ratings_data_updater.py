@@ -51,11 +51,7 @@ def update_for_datasets(
 ) -> None:
     average_imdb_votes = mean(title["imdb_votes"] for title in dataset_titles)
 
-    average_imdb_rating = mean(
-        title["imdb_rating"]
-        for title in dataset_titles
-        if title["imdb_votes"] >= average_imdb_votes
-    )
+    average_imdb_rating = mean(title["imdb_rating"] for title in dataset_titles)
 
     reviewed_title_ids = {review.yaml["imdb_id"] for review in markdown_reviews.read_all()}
 
