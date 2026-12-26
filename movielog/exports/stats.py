@@ -21,7 +21,12 @@ _STAN_LEE_RULE = frozenset((
     "nm1349117",  # Duke the horse
 ))
 
-_EXCLUSIONS = frozenset(("nm0498278", "nm0456158"))
+_NON_SCREENWRITERS = frozenset((
+    "nm0498278",  # Stan Lee
+    "nm0456158",  # Jack Kirby
+    "nm0522454",  # H.P. Lovecraft
+    "nm0001220",  # Ian Fleming
+))
 
 
 class _JsonMostWatchedPersonViewing(TypedDict):
@@ -31,6 +36,12 @@ class _JsonMostWatchedPersonViewing(TypedDict):
     releaseYear: str
     title: str
     reviewSlug: str | None
+
+
+class _JsonAllTimeMostWatchedPerson(TypedDict):
+    name: str
+    count: int
+    slug: str | None
 
 
 class _JsonMostWatchedPerson(TypedDict):
@@ -67,8 +78,8 @@ class _JsonAllTimeStats(TypedDict):
     decadeDistribution: list[_JsonDistribution]
     mediaDistribution: list[_JsonDistribution]
     mostWatchedTitles: list[_JsonMostWatchedTitle]
-    mostWatchedDirectors: list[_JsonMostWatchedPerson]
-    mostWatchedWriters: list[_JsonMostWatchedPerson]
+    mostWatchedDirectors: list[_JsonAllTimeMostWatchedPerson]
+    mostWatchedWriters: list[_JsonAllTimeMostWatchedPerson]
     mostWatchedPerformers: list[_JsonMostWatchedPerson]
     venueDistribution: list[_JsonDistribution]
     reviewCount: int
@@ -186,17 +197,16 @@ def _build_most_watched_performers(
     )
 
 
-def _build_most_watched_writers(
-    viewings: list[repository_api.Viewing],
-    repository_data: RepositoryData,
-) -> list[_JsonMostWatchedPerson]:
+def _group_viewings_by_writer(
+    viewings: list[repository_api.Viewing], repository_data: RepositoryData
+) -> dict[_NameImdbId, _MostWatchedPersonGroup]:
     viewings_by_name: dict[_NameImdbId, _MostWatchedPersonGroup] = defaultdict(
         _MostWatchedPersonGroup
     )
 
     for viewing in viewings:
         for writer in repository_data.titles[viewing.imdb_id].writers:
-            if writer.imdb_id in _EXCLUSIONS:
+            if writer.imdb_id in _NON_SCREENWRITERS:
                 continue
             key = frozenset((writer.imdb_id,))
             viewings_by_name[key].name = writer.name
@@ -209,7 +219,28 @@ def _build_most_watched_writers(
             credit_names=repository_data.titles[viewing.imdb_id].writers,
         )
 
+    return viewings_by_name
+
+
+def _build_most_watched_writers(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_writer(viewings=viewings, repository_data=repository_data)
+
     return _build_most_watched_person_list(
+        viewings_by_name=viewings_by_name,
+        repository_data=repository_data,
+    )
+
+
+def _build_all_time_most_watched_writers(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonAllTimeMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_writer(viewings=viewings, repository_data=repository_data)
+
+    return _build_all_time_most_watched_person_list(
         viewings_by_name=viewings_by_name,
         repository_data=repository_data,
     )
@@ -231,10 +262,10 @@ def _build_json_most_watched_person_viewing(
     )
 
 
-def _build_most_watched_directors(
+def _group_viewings_by_director(
     viewings: list[repository_api.Viewing],
     repository_data: RepositoryData,
-) -> list[_JsonMostWatchedPerson]:
+) -> dict[_NameImdbId, _MostWatchedPersonGroup]:
     viewings_by_name: dict[_NameImdbId, _MostWatchedPersonGroup] = defaultdict(
         _MostWatchedPersonGroup
     )
@@ -251,7 +282,32 @@ def _build_most_watched_directors(
             credit_names=repository_data.titles[viewing.imdb_id].directors,
         )
 
+    return viewings_by_name
+
+
+def _build_most_watched_directors(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_director(
+        viewings=viewings, repository_data=repository_data
+    )
+
     return _build_most_watched_person_list(
+        viewings_by_name=viewings_by_name,
+        repository_data=repository_data,
+    )
+
+
+def _build_all_time_most_watched_directors(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonAllTimeMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_director(
+        viewings=viewings, repository_data=repository_data
+    )
+
+    return _build_all_time_most_watched_person_list(
         viewings_by_name=viewings_by_name,
         repository_data=repository_data,
     )
@@ -281,6 +337,33 @@ def _build_most_watched_person_list(
                     )
                     for viewing in most_watched_person_group.viewings
                 ],
+            )
+        )
+
+    return sorted(
+        most_watched_person_list,
+        key=lambda most_watched_person: most_watched_person["count"],
+        reverse=True,
+    )[:10]
+
+
+def _build_all_time_most_watched_person_list(
+    viewings_by_name: dict[_NameImdbId, _MostWatchedPersonGroup],
+    repository_data: RepositoryData,
+) -> list[_JsonAllTimeMostWatchedPerson]:
+    most_watched_person_list = []
+
+    for indexed_imdb_id, most_watched_person_group in viewings_by_name.items():
+        if len(most_watched_person_group.viewings) < 2:
+            continue
+
+        cast_and_crew_member = repository_data.cast_and_crew.get(indexed_imdb_id)
+
+        most_watched_person_list.append(
+            _JsonAllTimeMostWatchedPerson(
+                name=most_watched_person_group.name,
+                count=len(most_watched_person_group.viewings),
+                slug=cast_and_crew_member.slug if cast_and_crew_member else None,
             )
         )
 
@@ -453,7 +536,7 @@ def _build_all_time_json_stats(
         mostWatchedTitles=_build_most_watched_titles(
             viewings=repository_data.viewings, repository_data=repository_data
         ),
-        mostWatchedDirectors=_build_most_watched_directors(
+        mostWatchedDirectors=_build_all_time_most_watched_directors(
             viewings=repository_data.viewings,
             repository_data=repository_data,
         ),
@@ -461,7 +544,7 @@ def _build_all_time_json_stats(
             viewings=repository_data.viewings,
             repository_data=repository_data,
         ),
-        mostWatchedWriters=_build_most_watched_writers(
+        mostWatchedWriters=_build_all_time_most_watched_writers(
             viewings=repository_data.viewings,
             repository_data=repository_data,
         ),
