@@ -148,7 +148,7 @@ requires-dist = [
     { name = "loguru", specifier = "==0.8.0" },
     { name = "prompt-toolkit", specifier = "==3.0.53" },
     { name = "pycountry", specifier = "==26.2.16" },
-    { name = "python-slugify", specifier = "==10.0.0" },
+    { name = "python-slugify", specifier = "==10.0.1" },
     { name = "pyyaml", specifier = "==6.0.5" },
     { name = "requests", specifier = "==2.34.2" },
 ]
@@ -226,14 +226,14 @@ wheels = [
 
 [[package]]
 name = "python-slugify"
-version = "10.0.0"
+version = "10.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "text-unidecode" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/12/8d/2c06ddf520bc94b5f96314370f1bdf4402d941e9e3318773f6c9d0fb0905/python_slugify-10.0.0.tar.gz", hash = "sha256:c6c7b3fa27e1890a60a48b667b51ba2ce93aa38f4338b6af9593315aa8068cc4", size = 77914, upload-time = "2026-12-26T21:56:10.802Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ba/24/5321e53ed20648ddc2ebc3013a77526cd7aeaf89418b5099e6c96410f9f5/python_slugify-10.0.1.tar.gz", hash = "sha256:b69543fb9bc065b751a7daf34936b3dcfb876627d45f75e20ff857ef5c25b6f3", size = 77524, upload-time = "2026-12-26T23:11:30.076Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8d/2b/36e7cb2c860f72f0ca8e8588a4938300574939dc1a73ad3211ff12029f21/python_slugify-10.0.0-py3-none-any.whl", hash = "sha256:417c0ad5f367f79315686caf2753ff0a528b6dadd02888a9669d019359583f45", size = 16896, upload-time = "2026-12-26T21:56:09.939Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/44/a60b64ff1b9284cadd12c9fc35982c4c10fb09ba7cdb6be7ce5298479276/python_slugify-10.0.1-py3-none-any.whl", hash = "sha256:2a6163ef8d3e0b2c9b7d5da446fdf52bfddcc330833ef9e1c69fd6813d65bfa7", size = 16447, upload-time = "2026-12-26T23:11:29.259Z" },
 ]
 
 [[package]]
