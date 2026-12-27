@@ -27,6 +27,11 @@ _NON_SCREENWRITERS = frozenset((
     "nm0522454",  # H.P. Lovecraft
     "nm0001220",  # Ian Fleming
     "nm0831290",  # Bram Stoker
+    "nm0000590",  # Edgar Allan Poe
+    "nm1293367",  # Larry Lieber
+    "nm1411347",  # Don Heck
+    "nm0923676",  # Dennis Wheatley
+    "nm0800209",  # Joe Simon
 ))
 
 
