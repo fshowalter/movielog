@@ -80,7 +80,7 @@ class _JsonAllTimeStats(TypedDict):
     mostWatchedTitles: list[_JsonMostWatchedTitle]
     mostWatchedDirectors: list[_JsonAllTimeMostWatchedPerson]
     mostWatchedWriters: list[_JsonAllTimeMostWatchedPerson]
-    mostWatchedPerformers: list[_JsonMostWatchedPerson]
+    mostWatchedPerformers: list[_JsonAllTimeMostWatchedPerson]
     venueDistribution: list[_JsonDistribution]
     reviewCount: int
 
@@ -168,10 +168,10 @@ def _apply_credit_teams_for_viewing(
             )
 
 
-def _build_most_watched_performers(
+def _group_viewings_by_performer(
     viewings: list[repository_api.Viewing],
     repository_data: RepositoryData,
-) -> list[_JsonMostWatchedPerson]:
+) -> dict[_NameImdbId, _MostWatchedPersonGroup]:
     viewings_by_name: dict[_NameImdbId, _MostWatchedPersonGroup] = defaultdict(
         _MostWatchedPersonGroup
     )
@@ -191,7 +191,32 @@ def _build_most_watched_performers(
             credit_names=repository_data.titles[viewing.imdb_id].performers,
         )
 
+    return viewings_by_name
+
+
+def _build_most_watched_performers(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_performer(
+        viewings=viewings, repository_data=repository_data
+    )
+
     return _build_most_watched_person_list(
+        viewings_by_name=viewings_by_name,
+        repository_data=repository_data,
+    )
+
+
+def _build_all_time_most_watched_performers(
+    viewings: list[repository_api.Viewing],
+    repository_data: RepositoryData,
+) -> list[_JsonAllTimeMostWatchedPerson]:
+    viewings_by_name = _group_viewings_by_performer(
+        viewings=viewings, repository_data=repository_data
+    )
+
+    return _build_all_time_most_watched_person_list(
         viewings_by_name=viewings_by_name,
         repository_data=repository_data,
     )
@@ -371,7 +396,7 @@ def _build_all_time_most_watched_person_list(
         most_watched_person_list,
         key=lambda most_watched_person: most_watched_person["count"],
         reverse=True,
-    )[:10]
+    )[:12]
 
 
 def _build_most_watched_title(
@@ -540,7 +565,7 @@ def _build_all_time_json_stats(
             viewings=repository_data.viewings,
             repository_data=repository_data,
         ),
-        mostWatchedPerformers=_build_most_watched_performers(
+        mostWatchedPerformers=_build_all_time_most_watched_performers(
             viewings=repository_data.viewings,
             repository_data=repository_data,
         ),
