@@ -26,6 +26,7 @@ _NON_SCREENWRITERS = frozenset((
     "nm0456158",  # Jack Kirby
     "nm0522454",  # H.P. Lovecraft
     "nm0001220",  # Ian Fleming
+    "nm0831290",  # Bram Stoker
 ))
 
 
