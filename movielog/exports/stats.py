@@ -375,7 +375,7 @@ def _build_most_watched_person_list(
         most_watched_person_list,
         key=lambda most_watched_person: most_watched_person["count"],
         reverse=True,
-    )[:10]
+    )[:12]
 
 
 def _build_all_time_most_watched_person_list(
