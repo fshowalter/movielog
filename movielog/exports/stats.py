@@ -34,6 +34,7 @@ _NON_SCREENWRITERS = frozenset((
     "nm0800209",  # Joe Simon
     "nm1270209",  # Clark Ashton Smith
     "nm0886597",  # S.S. Van Dine
+    "nm0241416",  # Alexandre Dumas
 ))
 
 
